@@ -2,9 +2,9 @@
 
 |Descripcion de la restricción|Usuario que expresa esta restricción|Justificación para esta restricción|Cómo considera que pueda afectar la arquitectura del sistema esta restricción|
 |-|-|-|-|
-|El diseño de la arquitectura debe completarse en 4 meses|Jefe de Proyecto|Un nuevo competidor ingresará al mercado, por lo que se requiere una respuesta rápida para no perder ventaja competitiva.|La arquitectura no puede ser demasiado compleja ni requerir tecnologías exóticas de difícil implementación. Debe priorizarse un diseño sólido pero pragmático que se pueda definir e iterar rápidamente.
-|El producto debe estar en operación en 12 meses|Jefe de Proyecto|Es el tiempo máximo disponible para desarrollar, probar y desplegar la solución completa antes de que el competidor se consolide.|Impulsa la necesidad de una arquitectura que facilite el desarrollo paralelo, la integración continua y el despliegue progresivo. Se favorecerán tecnologías y patrones conocidos por el equipo para reducir la curva de aprendizaje.|
-|Se cuenta con presupuesto para un equipo de desarrollo de 4 personas|Director Financiero / PMO|Limitación presupuestaria para la fase de desarrollo inicial.|La arquitectura debe ser lo suficientemente simple para ser entendida, mantenida y extendida por un equipo pequeño. Desacoplar el sistema en módulos bien definidos permitirá que el equipo trabaje en paralelo sin generar un overhead de comunicación insostenible.
+|El diseño de la arquitectura debe completarse en 4 meses|Jefe de Proyecto|Un nuevo competidor ingresará al mercado, por lo que se requiere una respuesta rápida para no perder ventaja competitiva.|La arquitectura no puede ser demasiado compleja.|
+|El producto debe estar en operación en 12 meses|Jefe de Proyecto|Es el tiempo máximo disponible para desarrollar, probar y desplegar la solución completa.|Impulsa la necesidad de una arquitectura que facilite el desarrollo paralelo, Se favorecerán tecnologías y patrones conocidos por el equipo para reducir la curva de aprendizaje.|
+|Se cuenta con presupuesto para un equipo de desarrollo de 4 personas|Director Financiero / PMO|Limitación presupuestaria para la fase de desarrollo inicial.|La arquitectura debe ser lo suficientemente simple para ser entendida, mantenida.
 
 **Objetivos de negocio**
 |Descripción de restricción|Usuario que expresa esta restricción|Justificación para esta restricción|Cómo considera que pueda afectar la arquitectura del sistema esta restricción|
