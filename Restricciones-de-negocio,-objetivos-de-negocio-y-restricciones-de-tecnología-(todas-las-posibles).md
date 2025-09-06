@@ -17,6 +17,6 @@
 **Restricciones de tecnologia**
 |Descripción de restricción|Usuario que expresa esta restricción|Justificación para esta restricción|Cómo considera que pueda afectar la arquitectura del sistema esta restricción|
 |-|-|-|-|
-|El sistema debe estar basado en Python|CTO / Líder Técnico|Decisión estratégica de la compañía, probablemente basada en la expertise interna existente o en la visión a largo plazo.|Define la tecnología base para el backend. La arquitectura debe elegir frameworks, librerías y patrones de diseño.|
+|El sistema debe estar basado en Python|CTO / Líder Técnico|Decisión de la empresa. Se toma según la experiencia que tiene y lo que quiere lograr a futuro.|Define la tecnología base para el backend. La arquitectura debe elegir frameworks, librerías y patrones de diseño.|
 |La herramienta de desarrollo a utilizar será Visual Studio Code|Líder de Desarrollo|Estándar definido para homogenizar el entorno de desarrollo y potenciar la productividad con configuraciones y extensiones compartidas.|Afecta a la arquitectura, pero influye en la productividad del equipo. Se pueden elegir tecnologías que tengan buen soporte en VSCode.|
 |La base de datos a utilizar deberá ser PostgreSQ|LArquitecto de Software / DBA|Decisión estratégica. PostgreSQL es una base de datos SQL robusta, que se alinean con las necesidades del sistema.|La arquitectura debe diseñar un esquema de base de datos eficiente y aprovechar las características de PostgreSQL.|
