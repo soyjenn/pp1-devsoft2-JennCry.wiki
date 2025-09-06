@@ -3,7 +3,7 @@
 |Descripcion de la restricción|Usuario que expresa esta restricción|Justificación para esta restricción|Cómo considera que pueda afectar la arquitectura del sistema esta restricción|
 |-|-|-|-|
 |El diseño de la arquitectura debe completarse en 4 meses|Jefe de Proyecto|Un nuevo competidor ingresará al mercado, por lo que se requiere una respuesta rápida para no perder ventaja competitiva.|La arquitectura no debe ser muy complicada ni usar tecnologías raras o difíciles. Debe enfocarse en un diseño claro, práctico y que se pueda ajustar rápido.|
-|El producto debe estar en operación en 12 meses|Jefe de Proyecto|Es el tiempo máximo disponible para desarrollar, probar y desplegar la solución completa.|Impulsa la necesidad de una arquitectura que facilite el desarrollo paralelo, Se favorecerán tecnologías y patrones conocidos por el equipo para reducir la curva de aprendizaje.|
+|El producto debe estar en operación en 12 meses|Jefe de Proyecto|Es el tiempo máximo disponible para desarrollar, probar y desplegar la solución completa.|Se necesita una arquitectura que facilite el desarrollo. Se usarán tecnologías y métodos conocidos por el equipo para que aprender sea más fácil.|
 |Se cuenta con presupuesto para un equipo de desarrollo de 4 personas|Director Financiero / PMO|Limitación presupuestaria para la fase de desarrollo inicial.|La arquitectura debe ser lo suficientemente simple para ser entendida, mantenida.
 
 **Objetivos de negocio**
